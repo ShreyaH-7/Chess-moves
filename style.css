@@ -1,0 +1,63 @@
+h1{
+    text-align: center;
+    margin-top: 20px;
+}
+body {
+  display: flex;
+  justify-content: center;  
+  align-items: center;      
+  height: 100vh;             
+  margin: 0;
+}
+
+#board {
+  display: grid;
+  grid-template-columns: repeat(8, 60px);
+}
+
+#board {
+  display: grid;
+  grid-template-columns: repeat(8, 60px);
+  width: fit-content;
+  margin-top: 20px;
+  border: 2px solid black;
+  align-items: center;
+}
+
+#board > div {
+  display: contents;
+  align-items: center;
+}
+.cell {
+  width: 60px;
+  height: 60px;
+  border: 1px solid #333;
+  cursor: pointer;
+  align-items: center;
+}
+
+.cell:nth-child(odd) {
+  background-color: #e0e0e0;
+  align-items: center;
+}
+
+.cell:nth-child(even) {
+  background-color: black;
+    align-items: center;
+}
+
+#board > div:nth-child(even) .cell:nth-child(odd) {
+  background-color: black;
+  align-items: center;
+  
+}
+
+#board > div:nth-child(even) .cell:nth-child(even) {
+  background-color: #e0e0e0;
+  align-items: center;
+}
+
+.selected {
+  background-color: red !important;
+
+}
